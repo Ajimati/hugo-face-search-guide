@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Reverse Face Search, Explained"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A plain explanation of what a face search can and cannot tell you, with a tool built in."
